@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e7615a",
+                        "accent-red": "#d1313d",
+                        "fire-orange": "#f59e0b",
+                        "charcoal": "#333333",
+                        "background-light": "#ffffff",
+                        "background-dark": "#120908",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .dark .glass-nav {
+            background: rgba(18, 9, 8, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-charcoal dark:text-gray-100 antialiased font-display">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 z-50 glass-nav border-b border-gray-100 dark:border-gray-800 px-4 py-3 flex items-center justify-between">
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-charcoal dark:text-white">menu</span>
+</button>
+<h1 class="text-lg font-extrabold tracking-tight text-charcoal dark:text-white">FALLAS <span class="text-primary">2026</span></h1>
+<button class="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-charcoal dark:text-white">account_circle</span>
+</button>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-[70vh] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Cinematic close-up of a colorful Fallas monument at night" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.7) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDhiwGSq98cF-154acps97pUS3AdQyfRNnYTICRcR9paa8xNgqxjy581WQ8KMgJ3VzPFgQBBsXEDox1r4fpnx1L0xIPBAO1pT4o-xRxKoNqxOqx0Kzr-ad-_M6Gc-YNxG-1KciHfFv8rUX6Rx7rv9LnnfKSpxcOq2hX76F6-FrL7z1Z7YnhaZZAqqjoDOT_MgPrBMK_0oy1kQTn41JE2XDmkFK9PxcU9brekJ-6X_iafGnGZgEyeXHnAoNap7U98rxUzp9_-EthnL0');">
+</div>
+<div class="absolute inset-0 flex flex-col justify-end p-6 pb-12">
+<span class="inline-block px-3 py-1 mb-3 text-[10px] font-bold tracking-widest uppercase bg-primary text-white rounded-full w-fit">Patrimonio de la Humanidad</span>
+<h2 class="text-4xl md:text-5xl font-extrabold text-white leading-[1.1] mb-6">
+                Viu les <br/>Falles 2026
+            </h2>
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary hover:bg-accent-red text-white py-4 rounded-xl font-bold text-base shadow-lg shadow-primary/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                    Ver Programa Oficial
+                </button>
+<button class="w-full bg-white/10 hover:bg-white/20 backdrop-blur-md text-white py-4 rounded-xl font-bold text-base transition-all border border-white/30 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">explore</span>
+                    Mapa de Fallas
+                </button>
+</div>
+</div>
+</section>
+<!-- Countdown Section -->
+<section class="px-6 -mt-8 relative z-10">
+<div class="bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-xl border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-widest">Cuenta atrás para la Plantà</p>
+<span class="flex h-2 w-2 rounded-full bg-fire-orange animate-pulse"></span>
+</div>
+<div class="grid grid-cols-4 gap-2">
+<div class="text-center">
+<p class="text-3xl font-extrabold text-accent-red">15</p>
+<p class="text-[10px] font-medium text-gray-400 uppercase">Días</p>
+</div>
+<div class="text-center border-l border-gray-100 dark:border-gray-800">
+<p class="text-3xl font-extrabold text-accent-red">04</p>
+<p class="text-[10px] font-medium text-gray-400 uppercase">Horas</p>
+</div>
+<div class="text-center border-l border-gray-100 dark:border-gray-800">
+<p class="text-3xl font-extrabold text-accent-red">22</p>
+<p class="text-[10px] font-medium text-gray-400 uppercase">Min</p>
+</div>
+<div class="text-center border-l border-gray-100 dark:border-gray-800">
+<p class="text-3xl font-extrabold text-accent-red">10</p>
+<p class="text-[10px] font-medium text-gray-400 uppercase">Seg</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Actions Grid -->
+<section class="p-6">
+<h3 class="text-xl font-extrabold mb-4 dark:text-white">Explora la Fiesta</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square bg-blue-50 dark:bg-blue-900/20 rounded-2xl p-4 flex flex-col justify-between border border-blue-100 dark:border-blue-800">
+<span class="material-symbols-outlined text-blue-500 text-3xl">castle</span>
+<div>
+<p class="font-bold text-charcoal dark:text-white">Fallas</p>
+<p class="text-xs text-blue-600 dark:text-blue-400">Especial &amp; Infantil</p>
+</div>
+</div>
+<div class="aspect-square bg-orange-50 dark:bg-orange-900/20 rounded-2xl p-4 flex flex-col justify-between border border-orange-100 dark:border-orange-800">
+<span class="material-symbols-outlined text-orange-500 text-3xl">restaurant</span>
+<div>
+<p class="font-bold text-charcoal dark:text-white">Gastronomía</p>
+<p class="text-xs text-orange-600 dark:text-orange-400">Buñuelos y Paella</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Vertical Timeline (Agenda) -->
+<section class="p-6">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-extrabold dark:text-white">Agenda de Hoy</h3>
+<button class="text-primary font-bold text-sm">Ver todo</button>
+</div>
+<div class="space-y-8 relative before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-gray-100 dark:before:bg-gray-800">
+<!-- Event 1 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-white dark:bg-background-dark border-4 border-primary z-10"></div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="text-xs font-extrabold text-primary uppercase tracking-tighter">14:00</span>
+<span class="text-[10px] px-2 py-0.5 bg-red-100 dark:bg-red-900/40 text-red-600 dark:text-red-400 rounded-full font-bold uppercase">En vivo</span>
+</div>
+<h4 class="font-bold text-lg dark:text-white leading-tight">La Mascletà</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-3">Plaza del Ayuntamiento</p>
+<div class="w-full h-32 rounded-xl bg-cover bg-center overflow-hidden" data-alt="Daytime fireworks with white smoke in a crowded plaza" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAC3s1sjHWtyLl83r1E2c76nA5Y_QAcERZPM8_8dj712cf57b4pwKYZWHmVIM5RWtvA-na6bCuY5sdWqurAqlNCK6mJXXK7D7hNi_evDmJ7X8GYPNWh6OL8kI3G5ciBnqdDfp5jkGhLqzvc45nnFLDtMoiViG_3zj8W2OR49xkREqfhZzn7oHqWgPSSqNirUDDbU1Y6IRskxfixSOXGLsVgaDheqWo2GfU23OJtwDGYiPTSrXUJwy9fCYjhCaAhHiWLmwLt-4m09xk');">
+</div>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="relative pl-10">
+<div class="absolute left-[5px] top-1.5 w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-600 z-10"></div>
+<div class="flex flex-col">
+<span class="text-xs font-extrabold text-gray-400 uppercase tracking-tighter mb-1">20:00</span>
+<h4 class="font-bold text-lg dark:text-white leading-tight">Encendido de Luces</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Barrio de Ruzafa</p>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="relative pl-10">
+<div class="absolute left-[5px] top-1.5 w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-600 z-10"></div>
+<div class="flex flex-col">
+<span class="text-xs font-extrabold text-gray-400 uppercase tracking-tighter mb-1">00:00</span>
+<h4 class="font-bold text-lg dark:text-white leading-tight">L'Albà de les Falles</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Espectáculo pirotécnico en toda la ciudad</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Padding for Floating Nav if any -->
+<div class="h-24"></div>
+<!-- Bottom Navigation Bar (iOS style) -->
+<footer class="fixed bottom-0 left-0 right-0 z-50 glass-nav border-t border-gray-100 dark:border-gray-800 pb-8 pt-3 px-8">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[28px] fill-[1]">home</span>
+<span class="text-[10px] font-bold">Inicio</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined text-[28px]">map</span>
+<span class="text-[10px] font-medium">Mapa</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined text-[28px]">calendar_today</span>
+<span class="text-[10px] font-medium">Agenda</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined text-[28px]">star</span>
+<span class="text-[10px] font-medium">Favoritos</span>
+</button>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Web Dev Club - Domina la Web desde Cero</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#d1333e", // color1 equivalent
+                "secondary": "#e5625c", // color2
+                "accent-yellow": "#f9bf76", // color3
+                "accent-blue": "#8eb2c5", // color4
+                "header-bg": "#615375", // color5
+                "background-light": "#f8f6f6",
+                "background-dark": "#1f1313",
+              },
+              fontFamily: {
+                "display": ["Lexend", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 selection:bg-primary selection:text-white">
+<!-- Header Section -->
+<header class="bg-header-bg text-white border-b border-white/10 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary rounded-lg flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white text-2xl">terminal</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight">WebDevClub</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-accent-yellow transition-colors" href="#about">About</a>
+<a class="text-sm font-semibold hover:text-accent-yellow transition-colors" href="#curriculum">Curriculum</a>
+<a class="text-sm font-semibold hover:text-accent-yellow transition-colors" href="#testimonials">Testimonials</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-secondary transition-all text-white px-6 py-2.5 rounded-lg text-sm font-bold shadow-md active:scale-95">
+                    Join Now
+                </button>
+</div>
+</div>
+</header>
+<main class="layout-container flex flex-col">
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-12 pb-20 lg:pt-24 lg:pb-32">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col gap-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary w-fit">
+<span class="material-symbols-outlined text-sm">rocket_launch</span>
+<span class="text-xs font-bold uppercase tracking-wider">Start Your Journey Today</span>
+</div>
+<h1 class="text-primary text-5xl lg:text-7xl font-black leading-[1.1] tracking-tight">
+                        Domina la Web <br/><span class="text-gray-900 dark:text-white underline decoration-accent-yellow underline-offset-8">desde Cero</span>
+</h1>
+<p class="text-lg lg:text-xl text-gray-600 dark:text-gray-400 leading-relaxed max-w-xl">
+                        Aprende las bases del desarrollo web moderno en nuestra comunidad estudiantil. No necesitas experiencia previa, solo ganas de crear cosas increíbles.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary hover:bg-primary text-white px-8 py-4 rounded-xl text-lg font-black shadow-xl shadow-secondary/20 transition-all flex items-center gap-2">
+                            Empieza Aquí
+                            <span class="material-symbols-outlined">chevron_right</span>
+</button>
+<button class="bg-gray-200 dark:bg-white/5 hover:bg-gray-300 dark:hover:bg-white/10 text-gray-900 dark:text-white px-8 py-4 rounded-xl text-lg font-bold transition-all">
+                            Ver Currículum
+                        </button>
+</div>
+<div class="flex items-center gap-4 mt-4">
+<div class="flex -space-x-3">
+<img alt="" class="size-10 rounded-full border-2 border-background-dark object-cover" data-alt="Student profile avatar 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiof646izM0fnLWZ5Ns_F1xmibWnzw2Gznrq3YjuUWxyAr2aDA4jNBsQu7ada1yx6mnN0Oygi_927L7IG--eScOYXpXNAPg3QI8lVfHYbARSEG3ad8E7rYbk1xSCkdJX1p1SMX-7WlHcvq_69_HVTl_p2JzbzOx7iFSPkZ1-ZioC60U6Ds4O7BmMICng-X2eIU_3PWmrbUeLup39rBXSDzjH4Ars7hPuUk7bqEW-mX2CwQaqESYc514WaEWJWq6Qya0X83xBJuS7BZ"/>
+<img alt="" class="size-10 rounded-full border-2 border-background-dark object-cover" data-alt="Student profile avatar 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRajckdZqN3juGS5bDsZW4BAfM7LakNT-zfNK182G0-N_X9L_Qf3cN1JyQw6ol_nsRl_TQq2zsRfAg5NL-SOTWGiYScb-ExYHQf_lAGRoGbhj64zr12IGYnPEKULQVVPlUmSi0JCL7nCUP8J0UfwBz9tt5jTtQ0Q-MEhJi7XppYR4LmtoMIqfpsxqGV-HkMtKavK0CisiK6vMZijFKq_Akxrl2JCc3A1tsUEWbFs6IVoSJPdULyWMbEIYUFyDQrsh49E9FPI9GoiXr"/>
+<img alt="" class="size-10 rounded-full border-2 border-background-dark object-cover" data-alt="Student profile avatar 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5lyTLXyomVaL1NMDAhZyFUOJFqh8-vIJQb0vZ6byvgXYSha0rM_huuyNfaHaQCNr8SBsdJsR9yTHmY9oJam4qvmBdy6UF5E6J1sTr3Tpth-3Ir_TbuL7o95ZwjIVzmZ--ZnF-bP7Nlpu3UaqgzRh-1iasUafSaF5-hZn16aJNKsPvjXh8y6fiKUND51s72moGLqa2CLfricJF2DtjGBYGsaaoB-HHyk4m8UFiAW16zyaAVYl32dyx6ZuOX1Ecuh_3Q5nzg86zcc6w"/>
+</div>
+<p class="text-sm font-medium text-gray-500"><span class="text-primary font-bold">+500</span> estudiantes ya se unieron</p>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary to-accent-yellow opacity-20 blur-3xl rounded-full"></div>
+<div class="relative bg-white/5 border border-white/10 p-4 rounded-2xl shadow-2xl backdrop-blur-sm">
+<img alt="" class="rounded-xl shadow-inner object-cover w-full h-full aspect-[4/3]" data-alt="Modern workspace with laptop showing code" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2a3D-eL3jZhDxF0UI2CHTzGM4oqLnGUmVuAscObIN4tmxcdLw5JOCCjM_m4sjQ0t1oW5y8BqDPrF2RhhmdPWp0OfregVWfCH_qjAHTkpuRKiOyFtWJ1WuBi9gWo7rikY8_i5ZV9xuumquWlkJqm_XBvT414NqgsNl9_wLEa1nbIOu1wj3aXMDtJugbltjLgBs2pffB_XWy0Bdnf0VoBlZF7gWoeq0T0lc43bOsIggzYHQDERJ2LL31o4NNXSQGx8IT8KFM-UmtBH5"/>
+<div class="absolute bottom-10 -left-10 bg-accent-blue p-6 rounded-2xl shadow-2xl hidden md:block max-w-[200px] border-4 border-background-dark">
+<p class="text-white text-xs font-bold leading-tight mb-2">PROYECTOS REALES</p>
+<p class="text-white/90 text-sm italic leading-snug">"Aprendí a crear mi propio portafolio en solo 2 semanas."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- What You Will Learn Section -->
+<section class="py-20 bg-gray-50 dark:bg-white/[0.02]" id="curriculum">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="flex flex-col gap-4 mb-16 max-w-2xl">
+<h2 class="text-accent-yellow font-black text-4xl lg:text-5xl leading-tight">¿Qué vas a aprender?</h2>
+<p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
+                        Nuestro plan de estudios está diseñado para llevarte paso a paso, enfocándonos en lo más importante para que construyas proyectos reales desde el primer día.
+                    </p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- HTML Card -->
+<div class="group relative bg-white dark:bg-background-dark p-8 rounded-2xl border-b-8 border-accent-yellow shadow-xl hover:-translate-y-2 transition-transform duration-300">
+<div class="size-16 bg-accent-yellow/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-accent-yellow text-4xl font-bold">html</span>
+</div>
+<h3 class="text-2xl font-black mb-4 group-hover:text-accent-yellow transition-colors">Estructura HTML</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-6">
+                            Aprende la semántica web, formularios y la jerarquía necesaria para que tus sitios sean accesibles y amigables para Google.
+                        </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">Semantic</span>
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">Forms</span>
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">SEO</span>
+</div>
+</div>
+<!-- CSS Card -->
+<div class="group relative bg-white dark:bg-background-dark p-8 rounded-2xl border-b-8 border-secondary shadow-xl hover:-translate-y-2 transition-transform duration-300">
+<div class="size-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary text-4xl font-bold">palette</span>
+</div>
+<h3 class="text-2xl font-black mb-4 group-hover:text-secondary transition-colors">Diseño con CSS</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-6">
+                            Domina Flexbox, CSS Grid y Responsive Design. Dale vida a tus sitios con colores vibrantes y layouts modernos.
+                        </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">Flexbox</span>
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">Grid</span>
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">Animation</span>
+</div>
+</div>
+<!-- JS Card -->
+<div class="group relative bg-white dark:bg-background-dark p-8 rounded-2xl border-b-8 border-primary shadow-xl hover:-translate-y-2 transition-transform duration-300">
+<div class="size-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl font-bold">javascript</span>
+</div>
+<h3 class="text-2xl font-black mb-4 group-hover:text-primary transition-colors">Lógica JS</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed mb-6">
+                            Haz tus páginas interactivas. Manipulación del DOM, eventos, y consumo de APIs para aplicaciones dinámicas.
+                        </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">Functions</span>
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">Events</span>
+<span class="px-3 py-1 bg-gray-100 dark:bg-white/5 rounded-full text-xs font-bold uppercase tracking-wider text-gray-500">APIs</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-20 lg:py-32 bg-accent-blue/10" id="testimonials">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="text-center mb-20">
+<h2 class="text-4xl lg:text-5xl font-black mb-4">Lo que dicen nuestros miembros</h2>
+<p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">Nuestra comunidad es el corazón del club. Descubre cómo han crecido nuestros estudiantes.</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-accent-blue rounded-3xl p-10 text-white relative overflow-hidden group">
+<span class="material-symbols-outlined absolute -right-4 -top-4 text-9xl text-white/10 rotate-12 transition-transform group-hover:rotate-0">format_quote</span>
+<div class="flex items-center gap-4 mb-6 relative">
+<img alt="" class="size-14 rounded-full border-2 border-white/50 object-cover" data-alt="Student testimonial portrait of Ana" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnQ-XJ-6T1VGZXX2ndamKg6mEIa7g6Ftz7feYjzkxXviw2OEDDZWRi7KeKJ6T_P-kOcWpO6VJp9sRApCHq9mJhU6v6KNKVw_fGFKijOjpqZVJFoK2NVfteu1QvukIRhNwRiWZoioJiuX4fn_vVFYMqoT93KREB1DEzIdiMroIOwpgWJGWPiLoNghlDgAcpwQdDyZpECmqCRQgKRkeykDHEznOrdLwvDDS-87W1hNkwIYwgVDZUrKCQQuYGnTbbhijobVIjSRQuDywu"/>
+<div>
+<h4 class="font-bold text-lg">Ana Garcia</h4>
+<div class="flex text-accent-yellow">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+</div>
+</div>
+<p class="text-xl italic font-medium leading-relaxed relative">
+                            "¡El Web Dev Club cambió mi vida! Pasé de no saber nada a construir mi propio portafolio y conseguir mi primera pasantía en 3 meses. El ambiente es increíble."
+                        </p>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-header-bg rounded-3xl p-10 text-white relative overflow-hidden group">
+<span class="material-symbols-outlined absolute -right-4 -top-4 text-9xl text-white/10 rotate-12 transition-transform group-hover:rotate-0">format_quote</span>
+<div class="flex items-center gap-4 mb-6 relative">
+<img alt="" class="size-14 rounded-full border-2 border-white/50 object-cover" data-alt="Student testimonial portrait of Luis" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARBwOwNY4HMXV4pnF-RU78nnjULsun0EVTHr-py1DFTH0IXvkvD_yafIxWjD0U5uLpjeVteoveYC8mjg1PA6h42LN5qmiSsR4Xdfu42TrlhBv28CYBdzpd7yBWwnyYQPJyShuH1A92YISzxwuetnNf5KbIs-baUsyQYTtAAhTSbZiwn0GbY4IH4wtZ-z0eLJDN09hizQk5blBgbk-wTMpmvetoRPEopUPhtQHJwgLj9VZYIBitAs69sgs03YnPOkKD8mNzxHnLXTeH"/>
+<div>
+<h4 class="font-bold text-lg">Luis Torres</h4>
+<div class="flex text-accent-yellow">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star_half</span>
+</div>
+</div>
+</div>
+<p class="text-xl italic font-medium leading-relaxed relative">
+                            "Gran atmósfera y mentores. Los proyectos son realmente prácticos y la comunidad es súper colaborativa. Si quieres aprender web, este es el lugar."
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-20 lg:py-32">
+<div class="max-w-5xl mx-auto px-6 lg:px-10">
+<div class="bg-primary rounded-[2.5rem] p-8 lg:p-20 text-center relative overflow-hidden shadow-2xl shadow-primary/30">
+<div class="absolute inset-0 bg-gradient-to-br from-black/20 to-transparent"></div>
+<div class="relative flex flex-col items-center gap-8">
+<h2 class="text-white text-4xl lg:text-6xl font-black leading-tight tracking-tight">¿Listo para construir el futuro?</h2>
+<p class="text-white/80 text-lg lg:text-xl max-w-2xl font-medium">
+                            Únete a cientos de estudiantes que ya están transformando sus ideas en realidades digitales.
+                        </p>
+<div class="flex flex-wrap justify-center gap-6">
+<button class="bg-white text-primary hover:bg-gray-100 px-10 py-5 rounded-2xl text-xl font-black transition-all shadow-lg active:scale-95">
+                                Registrarse Ahora
+                            </button>
+<button class="bg-white/10 hover:bg-white/20 text-white border border-white/30 backdrop-blur-md px-10 py-5 rounded-2xl text-xl font-bold transition-all">
+                                Hablar con un Mentor
+                            </button>
+</div>
+</div>
+<!-- Decorative shapes -->
+<div class="absolute -bottom-10 -left-10 size-40 bg-accent-yellow/20 rounded-full blur-3xl"></div>
+<div class="absolute -top-10 -right-10 size-40 bg-accent-blue/20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-dark text-white py-16 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="size-8 bg-primary rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-lg">terminal</span>
+</div>
+<h2 class="text-xl font-black">WebDevClub</h2>
+</div>
+<p class="text-gray-500 max-w-sm leading-relaxed">
+                        Inspirando a la próxima generación de desarrolladores web a través del aprendizaje práctico y comunitario.
+                    </p>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-6 text-accent-yellow">Explora</h4>
+<ul class="flex flex-col gap-4 text-gray-400 font-medium">
+<li><a class="hover:text-primary transition-colors" href="#">Cursos</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Talleres</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Proyectos</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Eventos</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-6 text-accent-yellow">Comunidad</h4>
+<ul class="flex flex-col gap-4 text-gray-400 font-medium">
+<li><a class="hover:text-primary transition-colors" href="#">Discord</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">GitHub</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Foro</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/5 text-gray-600 text-sm font-medium gap-4">
+<p>© 2024 Web Dev Club. Todos los derechos reservados.</p>
+<div class="flex gap-8">
+<a class="hover:text-white transition-colors" href="#">Privacidad</a>
+<a class="hover:text-white transition-colors" href="#">Términos</a>
+<a class="hover:text-white transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
